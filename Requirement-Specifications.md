@@ -20,6 +20,7 @@ Basic flow:
   - the user hits create account and the account is created.
 
 
+
 2.
 Name: 
 Login.
@@ -41,6 +42,7 @@ Basic flow:
   - the user enters their username and password as prompted.
   - the user hits login and they are logged in.
 
+
 3.
 Name: 
 My task list.
@@ -60,6 +62,7 @@ the user presses the button to view the task list
 Basic flow:
   - the user hits the button to bring them to the task list.
   - the task list is displayed.
+
   
 4.
 Name: 
@@ -82,6 +85,7 @@ Basic flow:
   - the user enters the details of their task
   - the user confirms their info and adds it
   - the task is added.
+
   
 5.
 Name: 
@@ -105,6 +109,7 @@ Basic flow:
   - the user commits any changes.
   - the task is updated.
 
+
 6.
 Name: 
 Delete task:
@@ -127,6 +132,7 @@ Basic flow:
   - the user clicks the delete button.
   - the task is deleted and removed from the task list.
 
+
 7.
 Name: 
 view area tasks:
@@ -146,6 +152,7 @@ the user clicks on the button to display area task list
 Basic flow:
   - the user hits the button to bring them to the area task list.
   - the area task list is displayed.
+
   
 8.
 Name: 
@@ -166,6 +173,7 @@ the user clicks on the button to display the task info.
 Basic flow:
   - the user hits the specicfic task in the task list.
   - the details are displayed.
+
   
 9.
 Name: 
@@ -186,6 +194,7 @@ the user clicks on the button to display the user info.
 Basic flow:
   - the user hits the button to bring them to the user info.
   - the user info is displayed.
+
   
 10.
 Name: 
@@ -207,6 +216,7 @@ Basic flow:
   - the user hits the button to bring them to the search page.
   - the user searches with keywords.
   - the tasks related to the keywords are displayed and clickable.
+
 
 11.
 Name: 
