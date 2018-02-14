@@ -220,7 +220,7 @@ Basic flow:
 
 11.
 Name: 
-Bidding:
+Bidding.
 
 Primary actor:
 User.
@@ -237,4 +237,24 @@ the user clicks the bid button in a task detail page
 Basic flow:
   - the user hits the bid button and brings them to the bid page.
   - the user enters a bid.
-- the task is updated with the new bid.
+  - the task is updated with the new bid.
+
+12.
+Name: 
+Task Bid Notification.
+
+Primary actor:
+User.
+
+Precondition:
+the user has a task that is able to be bidded on.
+
+Postcondition:
+A notification is given to the user.
+
+trigger:
+a different user bids on a task.
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on gets a notification.
