@@ -1,0 +1,1 @@
+![Skeleton of the UI Layout](https://github.com/CMPUT301W18T16/SpaghettiCodeHQ/blob/master/doc/Skeleton.png)
