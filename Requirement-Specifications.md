@@ -258,3 +258,403 @@ a different user bids on a task.
 Basic flow:
   - a user bids on a task.
   - the user whose task was bidded on gets a notification.
+
+13.
+Name: 
+Accept bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the task is given to the user who bidded.
+
+trigger:
+the user hit the accept button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on accepts the bid.
+  - the user who bidded on it gets the task.
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
+14.
+Name: 
+Decline bid.
+
+Primary actor:
+User.
+
+Precondition:
+there is at least 1 bid on the users task.
+
+Postcondition:
+the bid is removed from the task.
+
+trigger:
+the user hit the decline button
+
+Basic flow:
+  - a user bids on a task.
+  - the user whose task was bidded on declines the bid.
+  - the bid is removed from the task
+
