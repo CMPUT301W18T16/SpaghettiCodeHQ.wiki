@@ -1,5 +1,5 @@
 | User type | Definition |
-| --- | --- |  |
+| --- | --- | 
 | Requester | a requester is a logged in user who specifies tasks and is willing to pay a requester to complete the tasks |
 | Provider |  a provider is a logged in user who accepts tasks and complete such tasks to receive rewards |
 | System admin | a system admin is a person who operates upload server parameters, such as setting restrictions on size of uploaded image |
