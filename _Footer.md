@@ -1,3 +1,3 @@
-# SpaghettiCodeHQ Wiki
+# **SpaghettiCodeHQ Wiki**
 
 
