@@ -1,401 +1,398 @@
-1.
-Name: 
+### 1.
+**Name:**
 Create account.
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 a button to create an account is presented.
 
-Postcondition:
+**Postcondition:**
 the User has created an account with a username and password.
 
-trigger:
+**trigger:**
 the user hits create account.
 
-Basic flow:
+**Basic flow:**
   - the user enters the create account page by hitting create account.
   - the user enters a username, password, and details as prompted.
   - the user hits create account and the account is created.
 
 
 
-2.
-Name: 
+### 2.
+**Name:** 
 Login.
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 The User wants to login to an already created account.
 
-Postcondition:
+**Postcondition:**
 the User is logged in.
 
-trigger:
+**trigger:**
 The app is started.
 
-Basic flow:
+**Basic flow:**
   - the user enters the login page by starting the app
   - the user enters their username and password as prompted.
   - the user hits login and they are logged in.
 
 
-3.
-Name: 
+### 3.
+**Name:** 
 My task list.
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 the logged in user is presented with a button to go to their task list.
 
-Postcondition:
+**Postcondition:**
 the task list screen is displayed.
 
-trigger:
+**trigger:**
 the user presses the button to view the task list
 
-Basic flow:
+**Basic flow:**
   - the user hits the button to bring them to the task list.
   - the task list is displayed.
 
   
-4.
-Name: 
+### 4.
+**Name:** 
 Add task
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 the user is in the task list page and is presented with add new task.
 
-Postcondition:
+**Postcondition:**
 a new task is created and added to the list.
 
-trigger:
+**trigger:**
 the user hits the add task button
 
-Basic flow:
+**Basic flow:**
   - the user hits add task button in the list task page
   - the user enters the details of their task
   - the user confirms their info and adds it
   - the task is added.
 
   
-5.
-Name: 
+### 5.
+**Name:** 
 Edit task:
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 The User is presented with a clickable task list.
 
-Postcondition:
+**Postcondition:**
 the desired task is edited.
 
-trigger:
+**trigger:**
 the user clicks on a task in the task list.
 
-Basic flow:
+**Basic flow:**
   - the user clicks on a task in the task list.
   - the app displays the current editable info of the task.
   - the user commits any changes.
   - the task is updated.
 
 
-6.
-Name: 
+### 6.
+**Name:** 
 Delete task:
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 The User is presented with a clickable task list.
 
-Postcondition:
+**Postcondition:**
 the desired task is deleted.
 
-trigger:
+**trigger:**
 the user clicks on a task in the task list.
 
-Basic flow:
+**Basic flow:**
   - the user clicks on a task in the task list.
   - the app displays the current editable info of the task with a delete button.
   - the user clicks the delete button.
   - the task is deleted and removed from the task list.
 
 
-7.
-Name: 
+### 7.
+**Name:** 
 view area tasks:
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 the logged in user is presented with a button to go to their area task list.
 
-Postcondition:
+**Postcondition:**
 the area task list is displayed.
 
-trigger:
+**trigger:**
 the user clicks on the button to display area task list
 
-Basic flow:
+**Basic flow:**
   - the user hits the button to bring them to the area task list.
   - the area task list is displayed.
 
   
-8.
-Name: 
+### 8.
+**Name:** 
 view area task details:
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 the logged in user is presented with a clickable area task list.
 
-Postcondition:
+**Postcondition:**
 the clicked task info is displayed.
 
-trigger:
+**trigger:**
 the user clicks on the button to display the task info.
 
-Basic flow:
+**Basic flow:**
   - the user hits the specicfic task in the task list.
   - the details are displayed.
 
   
-9.
-Name: 
+### 9.
+**Name:** 
 view user:
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 the logged in user is presented with a clickable usename in the task details screen.
 
-Postcondition:
+**Postcondition:**
 the user info is displayed.
 
-trigger:
+**trigger:**
 the user clicks on the button to display the user info.
 
-Basic flow:
+**Basic flow:**
   - the user hits the button to bring them to the user info.
   - the user info is displayed.
 
   
-10.
-Name: 
+### 10.
+**Name:** 
 Search:
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 the logged in user is presented with a button to search the task list.
 
-Postcondition:
+**Postcondition:**
 the tasks relating to the search are displayed.
 
-trigger:
+**trigger:**
 the user selects search and searches with keywords.
 
-Basic flow:
+**Basic flow:**
   - the user hits the button to bring them to the search page.
   - the user searches with keywords.
   - the tasks related to the keywords are displayed and clickable.
 
 
-11.
-Name: 
+### 11.
+**Name:** 
 Bidding.
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 the logged in user is in a task details page that isn't their own and hits the bid button.
 
-Postcondition:
+**Postcondition:**
 a bid is placed.
 
-trigger:
+**trigger:**
 the user clicks the bid button in a task detail page
 
-Basic flow:
+**Basic flow:**
   - the user hits the bid button and brings them to the bid page.
   - the user enters a bid.
   - the task is updated with the new bid.
 
-12.
-Name: 
+### 12.
+**Name:** 
 Task Bid Notification.
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 the user has a task that is able to be bidded on.
 
-Postcondition:
+**Postcondition:**
 A notification is given to the user.
 
-trigger:
+**trigger:**
 a different user bids on a task.
 
-Basic flow:
+**Basic flow:**
   - a user bids on a task.
   - the user whose task was bidded on gets a notification.
 
-13.
-Name: 
+### 13.
+**Name:** 
 Accept bid.
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 there is at least 1 bid on the users task.
 
-Postcondition:
+**Postcondition:**
 the task is given to the user who bidded.
 
-trigger:
+**trigger:**
 the user hit the accept button
 
-Basic flow:
+**Basic flow:**
   - a user bids on a task.
   - the user whose task was bidded on accepts the bid.
   - the user who bidded on it gets the task.
 
-15.
-Name: 
+### 14.
+**Name:** 
 Offline.
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 the user is offline and edits or adds a task.
 
-Postcondition:
+**Postcondition:**
 the tasks are edited or added
 
-trigger:
+**trigger:**
 the user edits or adds a task offline.
 
-Basic flow:
+**Basic flow:**
   - the user edits a task offline
   - the changes happen when the device is back online
 
-16.
-Name: 
+### 15.
+**Name:** 
 add picture.
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 the user is editing or adding a new task.
 
-Postcondition:
+**Postcondition:**
 the picture is uploaded and attached to the task
 
-trigger:
+**trigger:**
 the user hits the upload picture button.
 
-Basic flow:
+**Basic flow:**
   - the user hits the upload picture button.
   - the user chooses a picture to upload.
   - the picture is added to the task.
 
-17.
-Name: 
+### 16.
+**Name:** 
 view picture.
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 there is a picture attached to the task and the user is in the task details.
 
-Postcondition:
+**Postcondition:**
 the picture is displayed.
 
-trigger:
+**trigger:**
 the user clicks on the picture
 
-Basic flow:
+**Basic flow:**
   - the user clicks on the picture
   - the the picture is displayed
   - the bid is removed from the task
 
-18.
-Name: 
+### 17.
+**Name:** 
 add location.
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 the user has opened one of their own tasks.
 
-Postcondition:
+**Postcondition:**
 a location on a map is added.
 
-trigger:
+**trigger:**
 the user hit the add location button
 
-Basic flow:
+**Basic flow:**
   - the user hits the add location button.
   - a map pops up and the user selects a location
   - the location is added to the task.
 
-19.
-Name: 
+### 18.
+**Name:** 
 view map.
 
-Primary actor:
+**Primary actor:**
 User.
 
-Precondition:
+**Precondition:**
 the task has at least one location and the user is on the task details page.
 
-Postcondition:
+**Postcondition:**
 the map is open on the users device.
 
-trigger:
+**trigger:**
 the user hits the view locations button.
 
-Basic flow:
+**Basic flow:**
   - the user hits the view locations button.
-  - the map opens on the users device.
+  - the map opens on the users device### 20. 
+**Name:** view specific maps. 
 
+### 19.
+**Primary actor:** User.
 
-20. 
-Name: view specific maps. 
+**Precondition:** the user is on list of all tasks page.
 
-Primary actor: User.
+**Postcondition:** the map is open on the users device with all tasks with status requested or bidded, within 5 km of the user's current location, being shown.
 
-Precondition: the user is on list of all tasks page.
+**trigger:** the user hits the "view nearby tasks on map" button.
 
-Postcondition: the map is open on the users device with all tasks with status requested or bidded, within 5 km of the user's current location, being shown.
-
-trigger: the user hits the "view nearby tasks on map" button.
-
-Basic flow: 
+**Basic flow:** 
   - the user hits the "view nearby tasks on map" button.
   - the map opens on the users device, with all nearby (within 5 km of the user's current location) tasks being shown. 
-
