@@ -12,6 +12,9 @@
 | rating | A Rating is an evaluation of performance of a provider from a requester. Multiple ratings can be added up and form an average rating of a provider. |
 | Geo location | A geo location is an option specified by a requester to provide a more detailed task; it also helps provider to visualize requested or bade tasks on a map. |
 
+## References to other competitive products:
+[Uber](https://www.uber.com)
+[Ebay](https://www.ebay.ca/)
 
 ## License
 This software is distributed under the terms of GNU General Public License v3.0. You can view detailed terms of use [here](https://github.com/CMPUT301W18T16/SpaghettiCodeHQ/blob/master/LICENSE).
