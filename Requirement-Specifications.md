@@ -109,7 +109,6 @@ the user clicks on a task in the task list.
   - the user commits any changes.
   - the task is updated.
 
-
 ### 6.
 **Name:** 
 Delete task:
