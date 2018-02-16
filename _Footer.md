@@ -1,0 +1,2 @@
+# SpaghettiCodeHQ Wiki
+
