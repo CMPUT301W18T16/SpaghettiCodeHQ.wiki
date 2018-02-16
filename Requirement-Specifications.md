@@ -384,4 +384,18 @@ Basic flow:
   - the map opens on the users device.
 
 
+20. 
+Name: view specific maps. 
+
+Primary actor: User.
+
+Precondition: the user is on list of all tasks page.
+
+Postcondition: the map is open on the users device with all tasks with status requested or bidded, within 5 km of the user's current location, being shown.
+
+trigger: the user hits the "view nearby tasks on map" button.
+
+Basic flow: 
+  - the user hits the "view nearby tasks on map" button.
+  - the map opens on the users device, with all nearby (within 5 km of the user's current location) tasks being shown. 
 
