@@ -1,3 +1,4 @@
+## Definition of Important Terms
 | Terms | Definition |
 | :---: | --- |
 | Requester | A requester is a logged-in user who specifies tasks and is willing to pay a requester to complete the tasks. |
@@ -10,3 +11,7 @@
 | Task status | A task status defines current state of the task. It can be specified by a requester or a provider. Task status can be one of: requested, bade, assigned, or done. |
 | rating | A Rating is an evaluation of performance of a provider from a requester. Multiple ratings can be added up and form an average rating of a provider. |
 | Geo location | A geo location is an option specified by a requester to provide a more detailed task; it also helps provider to visualize requested or bade tasks on a map. |
+
+
+## License
+This software is distributed under the terms of GNU General Public License v3.0. You can view detailed terms of use [here](https://github.com/CMPUT301W18T16/SpaghettiCodeHQ/blob/master/LICENSE).
