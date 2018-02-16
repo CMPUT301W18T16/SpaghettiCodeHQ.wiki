@@ -12,7 +12,7 @@
 | rating | A Rating is an evaluation of performance of a provider from a requester. Multiple ratings can be added up and form an average rating of a provider. |
 | Geo location | A geo location is an option specified by a requester to provide a more detailed task; it also helps provider to visualize requested or bade tasks on a map. |
 
-## References to other competitive products:
+## References to other competitive products
 [Uber](https://www.uber.com)
 
 [Ebay](https://www.ebay.ca/)
