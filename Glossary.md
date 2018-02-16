@@ -13,7 +13,7 @@
 | Geo location | A geo location is an option specified by a requester to provide a more detailed task; it also helps provider to visualize requested or bade tasks on a map. |
 
 ## References to other competitive products:
-[Uber](https://www.uber.com)
+[Uber](https://www.uber.com)\n
 [Ebay](https://www.ebay.ca/)
 
 ## License
