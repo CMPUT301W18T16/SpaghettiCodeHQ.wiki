@@ -40,8 +40,9 @@ the User is logged in.
 The app is started.
 
 **Basic flow:**
-  - the user enters the login page by starting the app
-  - the user enters their username and password as prompted.
+  1. the user enters the login page by starting the app
+  2. the user enters their username and password as prompted.
+  3. if the username or password is incorrect, the user will be prompted again
   - the user hits login and they are logged in.
 
 
