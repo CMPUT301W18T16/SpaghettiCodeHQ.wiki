@@ -17,7 +17,8 @@ the user hits create account.
 **Basic flow:**
   1. the user enters the create account page by hitting create account.
   2. the user enters a username, password, and details as prompted.
-  3. the app will only allow unused usernames, and will not allow too long or shore usernames
+  3. the app will only allow unused usernames, and will not allow too long or short usernames.
+  4. the details will only allow the proper information to be entered.
   4. the user hits create account and the account is created.
 
 
