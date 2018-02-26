@@ -14,6 +14,9 @@ the User has created an account with a username and password.
 **trigger:**
 the user hits create account.
 
+**User Story**
+As a user, I want to have an account associated to my tasks and information.
+
 **Basic flow:**
   1. the user enters the create account page by hitting create account.
   2. the user enters a username, password, and details as prompted.
@@ -39,6 +42,9 @@ the User is logged in.
 **trigger:**
 The app is started.
 
+**User Story**
+As a user, I want to have an account with a specific username paired with a password.
+
 **Basic flow:**
   1. the user enters the login page by starting the app
   2. the user enters their username and password as prompted.
@@ -62,6 +68,9 @@ the task list screen is displayed.
 **trigger:**
 the user presses the button to view the task list
 
+**User Story**
+As a user, I want to view my current tasks.
+
 **Basic flow:**
   1. the user hits the button to bring them to the task list.
   2. the task list is displayed.
@@ -82,6 +91,9 @@ a new task is created and added to the list.
 
 **trigger:**
 the user hits the add task button
+
+**User Story**
+As a user, I want to add a new task.
 
 **Basic flow:**
   1. the user hits add task button in the list task page
@@ -107,6 +119,9 @@ the desired task is edited.
 **trigger:**
 the user clicks on a task in the task list.
 
+**User Story**
+As a user, I want to edit a current task.
+
 **Basic flow:**
   1. the user clicks on a task in the task list.
   2. the app displays the current editable info of the task.
@@ -129,6 +144,9 @@ the desired task is deleted.
 
 **trigger:**
 the user clicks on a task in the task list.
+
+**User Story**
+As a user, I want to delete a current task.
 
 **Basic flow:**
   1. the user clicks on a task in the task list.
@@ -153,6 +171,9 @@ the area task list is displayed.
 **trigger:**
 the user clicks on the button to display area task list
 
+**User Story**
+As a user, I want to view a tasks' area.
+
 **Basic flow:**
   1. the user hits the button to bring them to the area task list.
   2. the area task list is displayed.
@@ -173,6 +194,9 @@ the clicked task info is displayed.
 
 **trigger:**
 the user clicks on the button to display the task info.
+
+**User Story**
+As a user, I want to view details of a specific task.
 
 **Basic flow:**
   1. the user hits the specicfic task in the task list.
@@ -195,6 +219,9 @@ the user info is displayed.
 **trigger:**
 the user clicks on the button to display the user info.
 
+**User Story**
+As a user, I want to view a specific user's information.
+
 **Basic flow:**
   1. the user hits the button to bring them to the user info.
   2. the user info is displayed.
@@ -215,6 +242,9 @@ the tasks relating to the search are displayed.
 
 **trigger:**
 the user selects search and searches with keywords.
+
+**User Story**
+As a user, I want to search for certain tasks using keywords.
 
 **Basic flow:**
   1. the user hits the button to bring them to the search page.
@@ -238,6 +268,9 @@ a bid is placed.
 **trigger:**
 the user clicks the bid button in a task detail page
 
+**User Story**
+As a user, I want to make a bid on a task.
+
 **Basic flow:**
   1. the user hits the bid button and brings them to the bid page.
   2. the user is only allowed to enter a bid smaller than the previous.
@@ -260,6 +293,9 @@ A notification is given to the user.
 **trigger:**
 a different user bids on a task.
 
+**User Story**
+As a user, I want to see bids on my own tasks.
+
 **Basic flow:**
   1. a user bids on a task.
   2. the user whose task was bidded on gets a notification.
@@ -279,6 +315,9 @@ the task is given to the user who bidded.
 
 **trigger:**
 the user hit the accept button
+
+**User Story**
+As a user, I want to accept a bid on my task.
 
 **Basic flow:**
   1. a user bids on a task.
@@ -300,6 +339,9 @@ the tasks are edited or added
 
 **trigger:**
 the user edits or adds a task offline.
+
+**User Story**
+As a user, I want to edit or add a task while offline.
 
 **Basic flow:**
   1. the user edits a task offline.
@@ -323,6 +365,10 @@ the picture is uploaded and attached to the task
 **trigger:**
 the user hits the upload picture button.
 
+**User Story**
+As a user, I want to add a picture to a task.
+As an administrator, I want the picture to have a limited size.
+
 **Basic flow:**
   1. the user hits the upload picture button.
   2. the user chooses a picture to upload.
@@ -345,6 +391,9 @@ the picture is displayed.
 **trigger:**
 the user clicks on the picture
 
+**User Story**
+As a user, I want to view a tasks' picture attachment.
+
 **Basic flow:**
   1. the user clicks on the picture
   2. the picture is displayed
@@ -365,6 +414,9 @@ a location on a map is added.
 
 **trigger:**
 the user hit the add location button
+
+**User Story**
+As a user, I want to add a geolocation to a task.
 
 **Basic flow:**
   1. the user hits the add location button.
@@ -387,6 +439,9 @@ the map is open on the users device.
 **trigger:**
 the user hits the view locations button.
 
+**User Story**
+As a user, I want to view a tasks' geolocation.
+
 **Basic flow:**
   1. the user hits the view locations button.
   2. the map opens on the users device with the location shown. 
@@ -407,6 +462,9 @@ the map is open on the users device with all tasks with status requested or bidd
 
 **trigger:** 
 the user hits the "view nearby tasks on map" button.
+
+**User Story**
+As a user, I want to view tasks within a 5 km radius of my location.
 
 **Basic flow:** 
   1. the user hits the "view nearby tasks on map" button.
