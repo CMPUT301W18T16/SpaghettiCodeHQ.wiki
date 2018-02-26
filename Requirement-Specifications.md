@@ -14,7 +14,7 @@ the User has created an account with a username and password.
 **trigger:**
 the user hits create account.
 
-**User Story**
+**User Story:**
 As a user, I want to have an account associated to my tasks and information.
 
 **Basic flow:**
@@ -42,7 +42,7 @@ the User is logged in.
 **trigger:**
 The app is started.
 
-**User Story**
+**User Story:**
 As a user, I want to have an account with a specific username paired with a password.
 
 **Basic flow:**
@@ -68,7 +68,7 @@ the task list screen is displayed.
 **trigger:**
 the user presses the button to view the task list
 
-**User Story**
+**User Story:**
 As a user, I want to view my current tasks.
 
 **Basic flow:**
@@ -92,7 +92,7 @@ a new task is created and added to the list.
 **trigger:**
 the user hits the add task button
 
-**User Story**
+**User Story:**
 As a user, I want to add a new task.
 
 **Basic flow:**
@@ -119,7 +119,7 @@ the desired task is edited.
 **trigger:**
 the user clicks on a task in the task list.
 
-**User Story**
+**User Story:**
 As a user, I want to edit a current task.
 
 **Basic flow:**
@@ -145,7 +145,7 @@ the desired task is deleted.
 **trigger:**
 the user clicks on a task in the task list.
 
-**User Story**
+**User Story:**
 As a user, I want to delete a current task.
 
 **Basic flow:**
@@ -171,7 +171,7 @@ the area task list is displayed.
 **trigger:**
 the user clicks on the button to display area task list
 
-**User Story**
+**User Story:**
 As a user, I want to view a tasks' area.
 
 **Basic flow:**
@@ -195,7 +195,7 @@ the clicked task info is displayed.
 **trigger:**
 the user clicks on the button to display the task info.
 
-**User Story**
+**User Story:**
 As a user, I want to view details of a specific task.
 
 **Basic flow:**
@@ -219,7 +219,7 @@ the user info is displayed.
 **trigger:**
 the user clicks on the button to display the user info.
 
-**User Story**
+**User Story:**
 As a user, I want to view a specific user's information.
 
 **Basic flow:**
@@ -243,7 +243,7 @@ the tasks relating to the search are displayed.
 **trigger:**
 the user selects search and searches with keywords.
 
-**User Story**
+**User Story:**
 As a user, I want to search for certain tasks using keywords.
 
 **Basic flow:**
@@ -268,7 +268,7 @@ a bid is placed.
 **trigger:**
 the user clicks the bid button in a task detail page
 
-**User Story**
+**User Story:**
 As a user, I want to make a bid on a task.
 
 **Basic flow:**
@@ -293,7 +293,7 @@ A notification is given to the user.
 **trigger:**
 a different user bids on a task.
 
-**User Story**
+**User Story:**
 As a user, I want to see bids on my own tasks.
 
 **Basic flow:**
@@ -316,7 +316,7 @@ the task is given to the user who bidded.
 **trigger:**
 the user hit the accept button
 
-**User Story**
+**User Story:**
 As a user, I want to accept a bid on my task.
 
 **Basic flow:**
@@ -340,7 +340,7 @@ the tasks are edited or added
 **trigger:**
 the user edits or adds a task offline.
 
-**User Story**
+**User Story:**
 As a user, I want to edit or add a task while offline.
 
 **Basic flow:**
@@ -365,7 +365,7 @@ the picture is uploaded and attached to the task
 **trigger:**
 the user hits the upload picture button.
 
-**User Story**
+**User Story:**
 As a user, I want to add a picture to a task.
 As an administrator, I want the picture to have a limited size.
 
@@ -391,7 +391,7 @@ the picture is displayed.
 **trigger:**
 the user clicks on the picture
 
-**User Story**
+**User Story:**
 As a user, I want to view a tasks' picture attachment.
 
 **Basic flow:**
@@ -415,7 +415,7 @@ a location on a map is added.
 **trigger:**
 the user hit the add location button
 
-**User Story**
+**User Story:**
 As a user, I want to add a geolocation to a task.
 
 **Basic flow:**
@@ -439,7 +439,7 @@ the map is open on the users device.
 **trigger:**
 the user hits the view locations button.
 
-**User Story**
+**User Story:**
 As a user, I want to view a tasks' geolocation.
 
 **Basic flow:**
@@ -463,7 +463,7 @@ the map is open on the users device with all tasks with status requested or bidd
 **trigger:** 
 the user hits the "view nearby tasks on map" button.
 
-**User Story**
+**User Story:**
 As a user, I want to view tasks within a 5 km radius of my location.
 
 **Basic flow:** 
