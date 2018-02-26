@@ -4,7 +4,7 @@ Welcome to the SpaghettiCodeHQ wiki!
 
 [[Google Doc of Group Meetings|https://docs.google.com/document/d/1TbiaGbXeCe-Ho6d5u62KoThcwzJ_ClBYH8XYek5ifXY/edit?usp=sharing]]
 
-**Project Part 2:**
+**Project Part 3:**
 
 1. [[Requirment Specification|https://github.com/CMPUT301W18T16/SpaghettiCodeHQ/wiki/Requirement-Specifications]]
 
