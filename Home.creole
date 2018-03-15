@@ -18,4 +18,4 @@ Welcome to the SpaghettiCodeHQ wiki!
 
 **Project Part 3:**
 
-1. [[Class Diagram|https://drive.google.com/file/d/1fA_4wfWJ2Yky12uXTBM8e85SjBBbtdTn/view?usp=sharing]]
+1. [[Class Diagram|https://github.com/CMPUT301W18T16/SpaghettiCodeHQ/blob/master/doc/UML2.png]]
